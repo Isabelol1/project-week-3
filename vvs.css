@@ -1,0 +1,133 @@
+/* OVERLAY */
+.cookie-overlay {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,.55);
+  backdrop-filter: blur(3px);
+  z-index: 9999;
+}
+
+#showCookie:checked ~ .cookie-overlay {
+  display: flex;
+}
+
+.cookie-bg {
+  position: absolute;
+  inset: 0;
+}
+
+/* MODAL */
+.cookie-modal {
+  position: relative;
+  background: #fff;
+  padding: 1.5rem;
+  max-width: 450px;
+  width: 90%;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.3);
+  animation: pop .25s ease;
+  font-family: system-ui, sans-serif;
+}
+
+@keyframes pop {
+  from { transform: translateY(25px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.cookie-modal h2 {
+  margin: 0 0 .5rem;
+  font-size: 1.4rem;
+}
+
+.cookie-modal p {
+  margin: 0 0 1rem;
+  color:#444;
+  line-height: 1.4;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: .5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  padding:.55rem .9rem;
+  border-radius:8px;
+  border:none;
+  background:#111;
+  color:#fff;
+  cursor:pointer;
+  display:inline-block;
+  text-align:center;
+}
+
+.btn.secondary {
+  background: #f3f3f3;
+  border: 1px solid #ddd;
+  color: #111;
+}
+
+/* SETTINGS */
+.settings {
+  max-height: 0;
+  overflow: hidden;
+  transition: .35s ease;
+}
+
+#openSettings:checked ~ .settings {
+  max-height: 500px;
+  margin-top: 1rem;
+}
+
+/* ROWS */
+.setting-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: .6rem 0;
+  border-bottom: 1px solid #efefef;
+}
+
+/* SWITCH */
+.switch {
+  width: 46px;
+  height: 24px;
+  background: #ccc;
+  border-radius: 999px;
+  position: relative;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.switch input {
+  position: absolute;
+  opacity: 0;
+}
+
+.switch .knob {
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border-radius: 999px;
+  position: absolute;
+  left:3px; top:3px;
+  transition: .25s;
+}
+
+.switch input:checked + .knob {
+  transform: translateX(20px);
+}
+
+.switch.on {
+  background: #4caf50;
+}
+
+.switch.on .knob {
+  transform: translateX(20px);
+}

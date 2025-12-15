@@ -1,0 +1,119 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #a0744e;
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+
+header {
+  background-image: url(download\ \(1\).jpg);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  color: rgb(255, 255, 255);
+  
+  padding: 2rem 1rem;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+
+
+section {
+ text-transform: uppercase;
+  max-width: 1000px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  text-align: center;
+  
+}
+
+h2 {
+  color: #010101;
+  margin-bottom: 1rem;
+}
+
+
+h3{  
+
+
+  size: 40pt;
+}
+.team-container {
+  
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.weetjes {
+  background-image: url(download.jpg) ;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  width: 250px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: popUp 1s ease forwards;
+  opacity: 0;
+}
+
+
+
+.weetjes:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+
+footer {
+  background-image: url(download\ \(1\).jpg);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 0;
+  width: auto;
+}
+
+
+
+  
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popUp {
+  0% { opacity: 0; transform: scale(0.8); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+
+@media (max-width: 768px) {
+  .team-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+}
+@media (prefers-color-scheme: dark) {
+
+}
